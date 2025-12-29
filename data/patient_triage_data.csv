@@ -1,0 +1,1001 @@
+heart_rate,oxygen_saturation,temperature,systolic_bp,diastolic_bp,respiratory_rate,triage_level,reason
+74,98,98.9,111,81,15,LOW,Vitals are within normal range
+63,94,102.7,180,94,26,HIGH,High blood pressure detected
+56,89,101.6,90,67,29,CRITICAL,Oxygen saturation is critically low
+111,94,100.3,115,104,11,HIGH,Elevated heart rate
+54,90,99.2,93,57,12,HIGH,Oxygen saturation is below normal
+68,99,96.6,136,86,10,LOW,Vitals are within normal range
+80,100,97.5,141,88,24,HIGH,High blood pressure detected
+75,99,101.4,165,63,14,HIGH,High blood pressure detected
+124,85,102.8,142,88,13,CRITICAL,Oxygen saturation is critically low
+137,86,103.0,172,69,13,CRITICAL,Oxygen saturation is critically low
+108,94,103.1,179,71,14,CRITICAL,Very high fever detected
+123,91,96.9,167,85,16,CRITICAL,Heart rate is in a dangerous range
+63,86,101.6,171,74,21,CRITICAL,Oxygen saturation is critically low
+89,91,98.1,123,81,27,HIGH,Oxygen saturation is below normal
+117,97,97.8,178,106,27,HIGH,Elevated heart rate
+82,85,99.9,163,97,26,CRITICAL,Oxygen saturation is critically low
+126,100,101.2,106,109,22,CRITICAL,Heart rate is in a dangerous range
+126,91,97.0,178,105,17,CRITICAL,Heart rate is in a dangerous range
+116,90,104.0,118,100,29,CRITICAL,Very high fever detected
+83,96,103.0,140,107,11,HIGH,High blood pressure detected
+116,89,97.3,180,81,18,CRITICAL,Oxygen saturation is critically low
+114,90,98.5,103,77,27,HIGH,Oxygen saturation is below normal
+88,99,99.9,119,64,15,LOW,Vitals are within normal range
+127,88,101.4,126,105,28,CRITICAL,Oxygen saturation is critically low
+131,99,97.2,148,99,26,CRITICAL,Heart rate is in a dangerous range
+60,88,102.2,149,67,20,CRITICAL,Oxygen saturation is critically low
+68,88,102.0,107,65,24,CRITICAL,Oxygen saturation is critically low
+106,91,101.4,162,110,16,HIGH,Oxygen saturation is below normal
+76,95,101.0,134,78,25,HIGH,Breathing rate is too high
+46,91,101.7,177,55,20,CRITICAL,Heart rate is in a dangerous range
+130,92,100.1,136,109,14,CRITICAL,Heart rate is in a dangerous range
+136,94,98.4,103,61,11,CRITICAL,Heart rate is in a dangerous range
+106,95,102.6,96,89,17,HIGH,Elevated heart rate
+45,91,98.6,106,70,12,CRITICAL,Heart rate is in a dangerous range
+91,94,99.8,167,78,19,HIGH,High blood pressure detected
+77,94,97.2,85,60,13,LOW,Vitals are within normal range
+107,90,102.0,136,85,14,HIGH,Oxygen saturation is below normal
+52,99,102.1,154,60,15,HIGH,High blood pressure detected
+121,89,96.0,132,62,14,CRITICAL,Oxygen saturation is critically low
+78,99,98.5,116,101,19,HIGH,High blood pressure detected
+117,97,101.8,167,67,12,HIGH,Elevated heart rate
+113,95,102.7,88,72,27,HIGH,Elevated heart rate
+137,99,96.4,106,65,10,CRITICAL,Heart rate is in a dangerous range
+109,85,99.6,163,64,22,CRITICAL,Oxygen saturation is critically low
+55,92,100.2,176,78,21,HIGH,Oxygen saturation is below normal
+48,98,102.2,174,99,20,CRITICAL,Heart rate is in a dangerous range
+50,89,97.0,108,63,29,CRITICAL,Oxygen saturation is critically low
+77,90,96.4,145,107,10,HIGH,Oxygen saturation is below normal
+56,86,96.2,120,86,14,CRITICAL,Oxygen saturation is critically low
+78,92,97.1,94,62,27,HIGH,Oxygen saturation is below normal
+69,97,96.1,91,90,18,LOW,Vitals are within normal range
+138,88,101.8,94,93,13,CRITICAL,Oxygen saturation is critically low
+87,95,100.7,162,65,24,HIGH,High blood pressure detected
+61,93,98.1,155,79,28,HIGH,Oxygen saturation is below normal
+99,91,103.6,89,85,21,CRITICAL,Very high fever detected
+97,92,98.6,167,90,14,HIGH,Oxygen saturation is below normal
+92,93,97.2,148,57,15,HIGH,Oxygen saturation is below normal
+60,88,99.1,163,102,18,CRITICAL,Oxygen saturation is critically low
+48,96,100.0,86,62,11,CRITICAL,Heart rate is in a dangerous range
+113,90,103.2,102,76,16,CRITICAL,Very high fever detected
+51,93,96.9,164,104,18,HIGH,Oxygen saturation is below normal
+82,100,97.0,153,93,25,HIGH,High blood pressure detected
+84,92,101.7,135,100,18,HIGH,Oxygen saturation is below normal
+68,98,99.5,85,84,24,LOW,Vitals are within normal range
+45,86,100.2,117,96,29,CRITICAL,Oxygen saturation is critically low
+105,97,101.4,135,101,11,HIGH,Elevated heart rate
+77,95,100.0,94,101,11,HIGH,High blood pressure detected
+73,95,100.6,160,90,24,HIGH,High blood pressure detected
+50,100,102.1,151,81,30,HIGH,High blood pressure detected
+85,92,97.3,90,103,28,HIGH,Oxygen saturation is below normal
+45,95,99.2,110,110,11,CRITICAL,Heart rate is in a dangerous range
+90,96,102.3,155,107,11,HIGH,High blood pressure detected
+70,95,102.6,124,85,24,MEDIUM,Fever detected
+103,94,103.9,141,75,28,CRITICAL,Very high fever detected
+140,90,100.7,149,75,15,CRITICAL,Heart rate is in a dangerous range
+45,94,100.8,122,107,15,CRITICAL,Heart rate is in a dangerous range
+119,85,96.4,161,102,11,CRITICAL,Oxygen saturation is critically low
+78,98,96.4,176,74,19,HIGH,High blood pressure detected
+56,85,98.4,90,86,30,CRITICAL,Oxygen saturation is critically low
+105,86,101.9,174,92,19,CRITICAL,Oxygen saturation is critically low
+115,87,103.9,85,97,12,CRITICAL,Oxygen saturation is critically low
+83,100,103.7,99,89,14,CRITICAL,Very high fever detected
+97,95,98.5,135,67,30,HIGH,Breathing rate is too high
+119,86,100.0,156,99,13,CRITICAL,Oxygen saturation is critically low
+109,91,100.9,121,106,26,HIGH,Oxygen saturation is below normal
+90,92,96.2,149,63,22,HIGH,Oxygen saturation is below normal
+65,99,99.9,141,93,24,HIGH,High blood pressure detected
+82,98,100.8,97,72,24,MEDIUM,Fever detected
+58,95,101.5,103,56,10,MEDIUM,Fever detected
+125,92,99.8,180,90,24,CRITICAL,Heart rate is in a dangerous range
+91,100,99.0,116,109,11,HIGH,High blood pressure detected
+115,90,102.0,91,63,28,HIGH,Oxygen saturation is below normal
+127,100,97.3,104,69,30,CRITICAL,Heart rate is in a dangerous range
+114,98,101.3,175,99,17,HIGH,Elevated heart rate
+99,89,103.3,136,75,14,CRITICAL,Oxygen saturation is critically low
+79,94,96.9,144,60,15,HIGH,High blood pressure detected
+79,88,102.1,120,60,17,CRITICAL,Oxygen saturation is critically low
+90,92,97.8,152,66,10,HIGH,Oxygen saturation is below normal
+85,85,101.7,123,65,20,CRITICAL,Oxygen saturation is critically low
+116,100,98.0,166,106,24,HIGH,Elevated heart rate
+102,87,103.3,148,89,16,CRITICAL,Oxygen saturation is critically low
+101,92,101.6,179,86,21,HIGH,Oxygen saturation is below normal
+57,86,103.1,98,58,30,CRITICAL,Oxygen saturation is critically low
+64,86,100.0,105,93,29,CRITICAL,Oxygen saturation is critically low
+66,90,102.6,110,100,25,HIGH,Oxygen saturation is below normal
+83,96,96.5,114,75,21,LOW,Vitals are within normal range
+77,90,102.4,157,94,22,HIGH,Oxygen saturation is below normal
+72,95,100.0,106,61,14,LOW,Vitals are within normal range
+119,88,96.2,106,71,19,CRITICAL,Oxygen saturation is critically low
+115,100,101.7,141,87,29,HIGH,Elevated heart rate
+138,96,101.7,97,89,22,CRITICAL,Heart rate is in a dangerous range
+95,88,97.4,124,70,12,CRITICAL,Oxygen saturation is critically low
+46,92,103.5,108,79,13,CRITICAL,Heart rate is in a dangerous range
+67,90,98.0,168,73,26,HIGH,Oxygen saturation is below normal
+93,94,101.1,170,71,19,HIGH,High blood pressure detected
+111,90,97.8,119,89,12,HIGH,Oxygen saturation is below normal
+89,93,101.7,152,55,26,HIGH,Oxygen saturation is below normal
+47,100,100.2,141,57,19,CRITICAL,Heart rate is in a dangerous range
+103,95,99.3,106,93,19,HIGH,Elevated heart rate
+99,97,103.6,91,103,17,CRITICAL,Very high fever detected
+58,88,101.7,156,93,29,CRITICAL,Oxygen saturation is critically low
+127,92,99.9,148,84,23,CRITICAL,Heart rate is in a dangerous range
+77,93,100.5,157,83,26,HIGH,Oxygen saturation is below normal
+127,92,100.6,94,76,30,CRITICAL,Heart rate is in a dangerous range
+96,92,98.9,108,74,27,HIGH,Oxygen saturation is below normal
+67,97,100.7,177,95,26,HIGH,High blood pressure detected
+107,92,100.9,139,76,23,HIGH,Oxygen saturation is below normal
+113,96,102.1,113,72,14,HIGH,Elevated heart rate
+49,85,103.7,101,94,17,CRITICAL,Oxygen saturation is critically low
+64,99,99.2,146,93,21,HIGH,High blood pressure detected
+47,87,96.3,155,69,14,CRITICAL,Oxygen saturation is critically low
+85,87,99.1,108,55,14,CRITICAL,Oxygen saturation is critically low
+82,97,103.1,94,98,29,CRITICAL,Very high fever detected
+107,93,102.7,139,108,13,HIGH,Oxygen saturation is below normal
+50,98,101.7,151,106,23,HIGH,High blood pressure detected
+98,96,100.8,123,107,20,HIGH,High blood pressure detected
+115,96,96.6,169,73,28,HIGH,Elevated heart rate
+81,90,102.5,127,76,28,HIGH,Oxygen saturation is below normal
+98,97,100.7,93,92,13,HIGH,High blood pressure detected
+93,94,98.2,112,72,24,LOW,Vitals are within normal range
+64,99,100.4,163,58,10,HIGH,High blood pressure detected
+102,86,97.6,123,83,13,CRITICAL,Oxygen saturation is critically low
+54,86,98.0,126,63,19,CRITICAL,Oxygen saturation is critically low
+93,88,100.3,103,70,13,CRITICAL,Oxygen saturation is critically low
+77,99,102.7,174,70,29,HIGH,High blood pressure detected
+63,98,101.3,135,89,17,MEDIUM,Fever detected
+87,88,101.9,100,108,15,CRITICAL,Oxygen saturation is critically low
+106,85,97.5,177,104,22,CRITICAL,Oxygen saturation is critically low
+88,94,97.7,115,68,30,HIGH,Breathing rate is too high
+55,86,100.6,135,62,18,CRITICAL,Oxygen saturation is critically low
+110,92,100.9,104,60,25,HIGH,Oxygen saturation is below normal
+94,98,97.3,99,60,27,HIGH,Breathing rate is too high
+76,96,96.4,140,108,26,HIGH,High blood pressure detected
+130,97,102.0,163,86,11,CRITICAL,Heart rate is in a dangerous range
+69,93,98.1,122,104,18,HIGH,Oxygen saturation is below normal
+72,90,103.6,165,84,22,CRITICAL,Very high fever detected
+120,99,103.4,100,63,29,CRITICAL,Very high fever detected
+139,87,103.7,121,70,28,CRITICAL,Oxygen saturation is critically low
+110,93,98.0,145,99,24,HIGH,Oxygen saturation is below normal
+80,90,96.5,108,105,20,HIGH,Oxygen saturation is below normal
+132,98,100.0,115,63,15,CRITICAL,Heart rate is in a dangerous range
+90,87,102.0,129,96,19,CRITICAL,Oxygen saturation is critically low
+45,89,101.4,178,65,15,CRITICAL,Oxygen saturation is critically low
+59,95,97.6,177,60,15,HIGH,High blood pressure detected
+70,87,101.6,142,65,15,CRITICAL,Oxygen saturation is critically low
+79,99,102.0,106,61,17,MEDIUM,Fever detected
+74,89,96.4,100,64,30,CRITICAL,Oxygen saturation is critically low
+109,93,103.3,113,88,23,CRITICAL,Very high fever detected
+138,92,96.4,117,59,25,CRITICAL,Heart rate is in a dangerous range
+49,92,97.4,178,63,13,CRITICAL,Heart rate is in a dangerous range
+49,95,97.6,117,65,22,CRITICAL,Heart rate is in a dangerous range
+135,91,97.2,107,103,10,CRITICAL,Heart rate is in a dangerous range
+124,99,100.5,109,87,14,CRITICAL,Heart rate is in a dangerous range
+108,95,100.9,159,61,26,HIGH,Elevated heart rate
+49,88,101.3,160,58,16,CRITICAL,Oxygen saturation is critically low
+113,89,97.7,170,101,26,CRITICAL,Oxygen saturation is critically low
+86,96,99.7,127,80,16,LOW,Vitals are within normal range
+124,91,102.7,149,75,23,CRITICAL,Heart rate is in a dangerous range
+78,95,102.8,110,101,23,HIGH,High blood pressure detected
+58,95,103.8,92,71,26,CRITICAL,Very high fever detected
+110,93,103.9,91,95,19,CRITICAL,Very high fever detected
+77,85,103.0,133,67,22,CRITICAL,Oxygen saturation is critically low
+69,87,101.9,130,61,27,CRITICAL,Oxygen saturation is critically low
+90,89,98.5,152,78,26,CRITICAL,Oxygen saturation is critically low
+57,100,102.0,94,75,21,MEDIUM,Fever detected
+132,99,100.3,124,93,24,CRITICAL,Heart rate is in a dangerous range
+98,97,97.7,139,64,15,LOW,Vitals are within normal range
+90,90,96.9,118,110,30,HIGH,Oxygen saturation is below normal
+137,99,103.2,145,108,21,CRITICAL,Heart rate is in a dangerous range
+109,92,98.6,137,72,30,HIGH,Oxygen saturation is below normal
+54,100,98.1,119,104,24,HIGH,High blood pressure detected
+69,85,101.0,108,94,10,CRITICAL,Oxygen saturation is critically low
+119,93,100.0,147,79,21,HIGH,Oxygen saturation is below normal
+65,90,98.4,98,70,15,HIGH,Oxygen saturation is below normal
+48,97,101.8,156,78,20,CRITICAL,Heart rate is in a dangerous range
+120,94,96.7,86,83,11,HIGH,Elevated heart rate
+100,98,97.9,133,73,19,LOW,Vitals are within normal range
+69,88,100.2,100,70,30,CRITICAL,Oxygen saturation is critically low
+80,90,99.5,120,92,28,HIGH,Oxygen saturation is below normal
+102,88,102.5,171,59,29,CRITICAL,Oxygen saturation is critically low
+63,96,103.6,140,107,27,CRITICAL,Very high fever detected
+114,92,102.3,93,77,10,HIGH,Oxygen saturation is below normal
+73,96,99.4,177,92,10,HIGH,High blood pressure detected
+126,90,101.1,104,91,28,CRITICAL,Heart rate is in a dangerous range
+130,87,98.5,130,108,10,CRITICAL,Oxygen saturation is critically low
+73,96,103.3,151,87,13,CRITICAL,Very high fever detected
+107,86,102.9,135,85,22,CRITICAL,Oxygen saturation is critically low
+116,97,96.9,112,66,15,HIGH,Elevated heart rate
+65,97,99.5,102,102,29,HIGH,High blood pressure detected
+114,94,103.7,103,67,28,CRITICAL,Very high fever detected
+124,97,97.8,88,94,24,CRITICAL,Heart rate is in a dangerous range
+95,97,98.2,116,68,27,HIGH,Breathing rate is too high
+65,90,101.2,85,69,14,HIGH,Oxygen saturation is below normal
+65,97,99.8,102,57,23,LOW,Vitals are within normal range
+89,90,103.2,94,59,28,CRITICAL,Very high fever detected
+109,97,100.1,130,92,10,HIGH,Elevated heart rate
+112,95,100.9,169,71,24,HIGH,Elevated heart rate
+66,100,102.2,114,93,26,HIGH,High blood pressure detected
+63,98,101.6,91,60,13,MEDIUM,Fever detected
+58,91,103.0,122,72,13,HIGH,Oxygen saturation is below normal
+106,93,96.6,121,102,27,HIGH,Oxygen saturation is below normal
+92,94,99.7,133,81,11,LOW,Vitals are within normal range
+63,96,102.9,116,63,24,MEDIUM,Fever detected
+55,96,97.0,174,88,30,HIGH,High blood pressure detected
+116,89,102.6,130,67,15,CRITICAL,Oxygen saturation is critically low
+66,91,96.4,129,91,23,HIGH,Oxygen saturation is below normal
+131,96,97.4,172,105,17,CRITICAL,Heart rate is in a dangerous range
+118,88,97.0,142,80,10,CRITICAL,Oxygen saturation is critically low
+100,93,97.6,123,65,14,HIGH,Oxygen saturation is below normal
+80,87,96.6,146,71,21,CRITICAL,Oxygen saturation is critically low
+137,95,96.0,134,77,30,CRITICAL,Heart rate is in a dangerous range
+96,88,98.7,132,69,16,CRITICAL,Oxygen saturation is critically low
+107,99,98.7,102,70,18,HIGH,Elevated heart rate
+68,85,98.3,101,106,15,CRITICAL,Oxygen saturation is critically low
+67,90,100.9,135,74,27,HIGH,Oxygen saturation is below normal
+93,97,99.4,159,61,13,HIGH,High blood pressure detected
+101,95,100.0,96,68,22,HIGH,Elevated heart rate
+91,99,99.3,112,107,18,HIGH,High blood pressure detected
+112,99,96.8,146,66,23,HIGH,Elevated heart rate
+87,96,101.0,138,77,17,MEDIUM,Fever detected
+137,99,98.8,124,82,11,CRITICAL,Heart rate is in a dangerous range
+58,92,102.8,114,103,16,HIGH,Oxygen saturation is below normal
+98,88,100.5,111,57,28,CRITICAL,Oxygen saturation is critically low
+86,95,99.1,128,105,25,HIGH,High blood pressure detected
+62,95,102.0,149,98,12,HIGH,High blood pressure detected
+125,88,100.5,121,102,23,CRITICAL,Oxygen saturation is critically low
+117,87,103.5,141,89,15,CRITICAL,Oxygen saturation is critically low
+45,87,99.2,164,79,27,CRITICAL,Oxygen saturation is critically low
+53,95,96.3,173,79,22,HIGH,High blood pressure detected
+117,90,99.8,129,81,26,HIGH,Oxygen saturation is below normal
+80,95,96.9,127,63,18,LOW,Vitals are within normal range
+53,99,99.1,173,55,11,HIGH,High blood pressure detected
+110,94,100.1,177,76,11,HIGH,Elevated heart rate
+52,100,100.2,85,90,27,HIGH,Breathing rate is too high
+58,100,96.4,123,89,18,LOW,Vitals are within normal range
+57,95,101.9,180,99,17,HIGH,High blood pressure detected
+106,92,102.2,177,95,16,HIGH,Oxygen saturation is below normal
+119,95,100.4,153,84,27,HIGH,Elevated heart rate
+119,87,101.2,178,84,19,CRITICAL,Oxygen saturation is critically low
+92,90,101.6,173,94,10,HIGH,Oxygen saturation is below normal
+134,96,98.3,162,106,16,CRITICAL,Heart rate is in a dangerous range
+63,96,101.5,148,97,28,HIGH,High blood pressure detected
+128,99,97.6,137,65,21,CRITICAL,Heart rate is in a dangerous range
+50,95,99.5,129,83,21,LOW,Vitals are within normal range
+48,88,103.5,99,55,28,CRITICAL,Oxygen saturation is critically low
+131,95,99.5,102,58,12,CRITICAL,Heart rate is in a dangerous range
+59,100,97.6,124,63,17,LOW,Vitals are within normal range
+54,87,97.5,172,99,13,CRITICAL,Oxygen saturation is critically low
+131,90,99.3,166,77,22,CRITICAL,Heart rate is in a dangerous range
+100,96,96.7,89,66,27,HIGH,Breathing rate is too high
+91,97,96.3,120,86,30,HIGH,Breathing rate is too high
+79,97,101.6,108,90,18,MEDIUM,Fever detected
+69,93,103.7,87,110,26,CRITICAL,Very high fever detected
+119,92,97.6,149,103,10,HIGH,Oxygen saturation is below normal
+116,95,99.1,89,80,12,HIGH,Elevated heart rate
+133,99,96.4,111,108,11,CRITICAL,Heart rate is in a dangerous range
+90,89,101.6,99,91,10,CRITICAL,Oxygen saturation is critically low
+137,94,99.5,115,105,11,CRITICAL,Heart rate is in a dangerous range
+115,95,100.6,167,69,10,HIGH,Elevated heart rate
+46,85,102.8,150,89,19,CRITICAL,Oxygen saturation is critically low
+46,86,97.8,111,74,14,CRITICAL,Oxygen saturation is critically low
+63,94,101.9,140,92,28,HIGH,High blood pressure detected
+75,93,102.1,110,110,26,HIGH,Oxygen saturation is below normal
+115,92,103.9,171,70,30,CRITICAL,Very high fever detected
+58,89,102.1,107,84,19,CRITICAL,Oxygen saturation is critically low
+46,89,103.3,180,98,29,CRITICAL,Oxygen saturation is critically low
+69,99,99.8,152,92,28,HIGH,High blood pressure detected
+134,93,101.5,142,82,25,CRITICAL,Heart rate is in a dangerous range
+45,91,102.1,140,96,20,CRITICAL,Heart rate is in a dangerous range
+79,88,103.7,132,56,21,CRITICAL,Oxygen saturation is critically low
+129,93,96.9,169,83,13,CRITICAL,Heart rate is in a dangerous range
+53,93,100.9,121,63,21,HIGH,Oxygen saturation is below normal
+48,85,101.1,161,59,10,CRITICAL,Oxygen saturation is critically low
+98,95,98.4,153,104,13,HIGH,High blood pressure detected
+64,90,98.5,120,88,28,HIGH,Oxygen saturation is below normal
+84,85,103.2,106,95,25,CRITICAL,Oxygen saturation is critically low
+78,97,100.5,111,92,15,HIGH,High blood pressure detected
+72,99,103.4,176,92,25,CRITICAL,Very high fever detected
+106,95,96.4,178,60,20,HIGH,Elevated heart rate
+102,93,97.1,100,70,18,HIGH,Oxygen saturation is below normal
+117,89,98.5,170,98,18,CRITICAL,Oxygen saturation is critically low
+67,92,101.5,125,67,19,HIGH,Oxygen saturation is below normal
+65,89,98.7,163,101,14,CRITICAL,Oxygen saturation is critically low
+79,96,98.7,155,109,10,HIGH,High blood pressure detected
+63,91,100.5,121,59,13,HIGH,Oxygen saturation is below normal
+91,100,97.6,90,73,24,LOW,Vitals are within normal range
+56,100,97.8,114,68,18,LOW,Vitals are within normal range
+45,97,96.8,138,69,20,CRITICAL,Heart rate is in a dangerous range
+82,100,102.6,158,98,20,HIGH,High blood pressure detected
+71,95,103.7,109,69,10,CRITICAL,Very high fever detected
+130,94,96.4,105,85,12,CRITICAL,Heart rate is in a dangerous range
+50,89,103.2,109,103,28,CRITICAL,Oxygen saturation is critically low
+66,97,103.6,171,101,10,CRITICAL,Very high fever detected
+70,97,103.2,164,75,25,CRITICAL,Very high fever detected
+135,89,101.6,134,100,27,CRITICAL,Oxygen saturation is critically low
+48,89,96.9,154,91,30,CRITICAL,Oxygen saturation is critically low
+131,100,98.8,142,72,17,CRITICAL,Heart rate is in a dangerous range
+122,85,100.4,85,61,26,CRITICAL,Oxygen saturation is critically low
+110,95,98.8,102,69,19,HIGH,Elevated heart rate
+90,88,103.3,160,61,22,CRITICAL,Oxygen saturation is critically low
+48,95,98.7,116,56,26,CRITICAL,Heart rate is in a dangerous range
+90,93,100.1,178,100,23,HIGH,Oxygen saturation is below normal
+122,100,103.6,88,73,18,CRITICAL,Heart rate is in a dangerous range
+115,94,96.4,147,92,16,HIGH,Elevated heart rate
+124,96,101.9,147,95,24,CRITICAL,Heart rate is in a dangerous range
+120,100,96.4,132,95,16,HIGH,Elevated heart rate
+138,93,99.8,154,57,10,CRITICAL,Heart rate is in a dangerous range
+65,92,98.3,163,86,17,HIGH,Oxygen saturation is below normal
+89,93,103.2,177,71,18,CRITICAL,Very high fever detected
+50,97,102.1,107,102,29,HIGH,High blood pressure detected
+132,93,99.9,180,65,28,CRITICAL,Heart rate is in a dangerous range
+51,86,99.2,128,61,29,CRITICAL,Oxygen saturation is critically low
+106,95,97.5,122,100,10,HIGH,Elevated heart rate
+68,94,100.2,122,88,14,MEDIUM,Fever detected
+117,98,101.4,141,89,22,HIGH,Elevated heart rate
+65,97,97.5,138,67,19,LOW,Vitals are within normal range
+68,96,103.3,91,68,26,CRITICAL,Very high fever detected
+109,95,102.2,161,72,26,HIGH,Elevated heart rate
+100,86,100.3,119,87,29,CRITICAL,Oxygen saturation is critically low
+123,92,96.1,178,89,25,CRITICAL,Heart rate is in a dangerous range
+138,86,99.1,106,59,21,CRITICAL,Oxygen saturation is critically low
+75,85,98.0,169,68,15,CRITICAL,Oxygen saturation is critically low
+91,100,98.9,98,101,23,HIGH,High blood pressure detected
+101,90,97.5,176,102,23,HIGH,Oxygen saturation is below normal
+71,94,103.2,124,57,21,CRITICAL,Very high fever detected
+137,97,96.6,175,88,21,CRITICAL,Heart rate is in a dangerous range
+77,92,102.3,90,63,28,HIGH,Oxygen saturation is below normal
+114,98,98.1,172,91,16,HIGH,Elevated heart rate
+124,99,100.9,135,105,25,CRITICAL,Heart rate is in a dangerous range
+65,98,98.7,132,84,28,HIGH,Breathing rate is too high
+132,97,101.8,115,65,19,CRITICAL,Heart rate is in a dangerous range
+65,97,101.9,90,69,12,MEDIUM,Fever detected
+57,90,98.4,176,110,18,HIGH,Oxygen saturation is below normal
+103,99,98.6,180,107,12,HIGH,Elevated heart rate
+58,89,99.0,167,98,27,CRITICAL,Oxygen saturation is critically low
+130,92,100.5,170,85,13,CRITICAL,Heart rate is in a dangerous range
+127,90,100.6,165,56,21,CRITICAL,Heart rate is in a dangerous range
+103,92,103.7,112,102,24,CRITICAL,Very high fever detected
+73,91,96.7,110,103,13,HIGH,Oxygen saturation is below normal
+140,87,103.2,99,55,27,CRITICAL,Oxygen saturation is critically low
+105,99,100.8,155,89,24,HIGH,Elevated heart rate
+72,98,98.6,180,98,14,HIGH,High blood pressure detected
+52,88,103.7,126,74,17,CRITICAL,Oxygen saturation is critically low
+107,98,97.6,131,84,12,HIGH,Elevated heart rate
+67,91,102.8,147,80,14,HIGH,Oxygen saturation is below normal
+103,97,102.9,92,89,29,HIGH,Elevated heart rate
+119,86,98.1,111,77,16,CRITICAL,Oxygen saturation is critically low
+74,87,103.9,135,91,19,CRITICAL,Oxygen saturation is critically low
+58,96,99.5,138,96,14,HIGH,High blood pressure detected
+47,98,98.4,116,80,23,CRITICAL,Heart rate is in a dangerous range
+68,96,101.1,139,101,12,HIGH,High blood pressure detected
+74,86,103.8,130,62,24,CRITICAL,Oxygen saturation is critically low
+87,91,99.9,170,96,17,HIGH,Oxygen saturation is below normal
+128,87,97.5,160,77,26,CRITICAL,Oxygen saturation is critically low
+109,100,101.1,146,91,21,HIGH,Elevated heart rate
+45,88,97.9,164,73,18,CRITICAL,Oxygen saturation is critically low
+82,94,102.2,150,88,22,HIGH,High blood pressure detected
+65,86,96.0,85,75,21,CRITICAL,Oxygen saturation is critically low
+65,87,103.9,149,91,29,CRITICAL,Oxygen saturation is critically low
+112,86,97.8,158,108,19,CRITICAL,Oxygen saturation is critically low
+127,90,99.0,148,110,25,CRITICAL,Heart rate is in a dangerous range
+112,93,97.7,98,64,24,HIGH,Oxygen saturation is below normal
+46,97,103.7,110,60,12,CRITICAL,Heart rate is in a dangerous range
+48,87,102.5,135,60,10,CRITICAL,Oxygen saturation is critically low
+55,100,103.4,105,68,29,CRITICAL,Very high fever detected
+66,91,99.7,129,87,28,HIGH,Oxygen saturation is below normal
+68,91,102.5,170,94,20,HIGH,Oxygen saturation is below normal
+95,85,100.5,88,62,16,CRITICAL,Oxygen saturation is critically low
+83,91,96.9,104,89,28,HIGH,Oxygen saturation is below normal
+80,94,102.2,158,71,20,HIGH,High blood pressure detected
+77,91,99.0,133,67,22,HIGH,Oxygen saturation is below normal
+111,95,101.1,155,67,28,HIGH,Elevated heart rate
+106,91,103.0,93,71,20,HIGH,Oxygen saturation is below normal
+47,86,100.6,109,64,25,CRITICAL,Oxygen saturation is critically low
+119,89,101.9,88,107,25,CRITICAL,Oxygen saturation is critically low
+76,93,102.6,138,77,25,HIGH,Oxygen saturation is below normal
+46,85,99.5,165,57,17,CRITICAL,Oxygen saturation is critically low
+89,90,100.7,145,108,29,HIGH,Oxygen saturation is below normal
+80,100,102.0,178,103,19,HIGH,High blood pressure detected
+106,93,99.7,104,55,28,HIGH,Oxygen saturation is below normal
+61,98,103.3,122,68,21,CRITICAL,Very high fever detected
+104,100,97.5,147,110,26,HIGH,Elevated heart rate
+53,90,100.1,109,95,25,HIGH,Oxygen saturation is below normal
+115,91,100.7,90,79,20,HIGH,Oxygen saturation is below normal
+97,98,100.2,138,76,16,MEDIUM,Fever detected
+51,99,98.3,173,63,12,HIGH,High blood pressure detected
+62,95,101.1,163,71,16,HIGH,High blood pressure detected
+80,99,101.3,159,67,11,HIGH,High blood pressure detected
+98,99,96.8,117,68,19,LOW,Vitals are within normal range
+134,95,99.8,169,106,22,CRITICAL,Heart rate is in a dangerous range
+139,94,102.2,100,56,20,CRITICAL,Heart rate is in a dangerous range
+136,98,98.5,103,60,10,CRITICAL,Heart rate is in a dangerous range
+63,98,103.8,96,68,26,CRITICAL,Very high fever detected
+139,87,100.9,119,77,10,CRITICAL,Oxygen saturation is critically low
+61,93,96.9,160,99,11,HIGH,Oxygen saturation is below normal
+126,93,99.8,173,104,13,CRITICAL,Heart rate is in a dangerous range
+119,88,100.0,160,100,28,CRITICAL,Oxygen saturation is critically low
+105,93,97.6,174,110,23,HIGH,Oxygen saturation is below normal
+122,92,100.9,102,68,30,CRITICAL,Heart rate is in a dangerous range
+124,90,101.3,126,63,28,CRITICAL,Heart rate is in a dangerous range
+61,95,102.5,95,59,28,HIGH,Breathing rate is too high
+126,91,101.6,163,99,20,CRITICAL,Heart rate is in a dangerous range
+122,92,99.9,150,72,12,CRITICAL,Heart rate is in a dangerous range
+114,89,104.0,144,76,17,CRITICAL,Oxygen saturation is critically low
+55,94,101.4,168,73,13,HIGH,High blood pressure detected
+115,85,101.6,117,55,21,CRITICAL,Oxygen saturation is critically low
+119,94,96.0,101,72,17,HIGH,Elevated heart rate
+54,91,102.5,96,71,23,HIGH,Oxygen saturation is below normal
+65,87,101.9,156,95,13,CRITICAL,Oxygen saturation is critically low
+129,85,103.5,180,55,19,CRITICAL,Oxygen saturation is critically low
+71,87,100.1,129,104,20,CRITICAL,Oxygen saturation is critically low
+91,99,102.3,128,101,14,HIGH,High blood pressure detected
+82,96,102.8,151,78,25,HIGH,High blood pressure detected
+120,92,102.8,150,77,28,HIGH,Oxygen saturation is below normal
+131,92,99.4,107,105,28,CRITICAL,Heart rate is in a dangerous range
+85,87,102.2,111,57,26,CRITICAL,Oxygen saturation is critically low
+119,86,97.7,157,81,13,CRITICAL,Oxygen saturation is critically low
+91,94,97.0,116,71,20,LOW,Vitals are within normal range
+71,92,103.8,158,93,17,CRITICAL,Very high fever detected
+53,86,102.3,164,103,21,CRITICAL,Oxygen saturation is critically low
+134,95,96.4,94,56,21,CRITICAL,Heart rate is in a dangerous range
+81,94,102.3,147,61,22,HIGH,High blood pressure detected
+126,96,97.8,163,78,12,CRITICAL,Heart rate is in a dangerous range
+134,90,101.8,180,78,12,CRITICAL,Heart rate is in a dangerous range
+102,96,101.5,103,86,28,HIGH,Elevated heart rate
+50,89,100.5,132,62,26,CRITICAL,Oxygen saturation is critically low
+51,89,98.6,133,95,16,CRITICAL,Oxygen saturation is critically low
+84,95,103.0,141,69,12,HIGH,High blood pressure detected
+132,87,98.0,135,95,16,CRITICAL,Oxygen saturation is critically low
+130,94,101.5,141,71,13,CRITICAL,Heart rate is in a dangerous range
+95,86,96.5,149,93,13,CRITICAL,Oxygen saturation is critically low
+68,91,103.2,134,79,12,CRITICAL,Very high fever detected
+100,89,96.3,89,73,18,CRITICAL,Oxygen saturation is critically low
+116,98,103.0,136,101,14,HIGH,Elevated heart rate
+73,87,103.4,90,82,17,CRITICAL,Oxygen saturation is critically low
+66,93,96.9,135,89,22,HIGH,Oxygen saturation is below normal
+70,92,103.9,95,99,14,CRITICAL,Very high fever detected
+111,95,100.3,95,57,30,HIGH,Elevated heart rate
+116,93,103.5,105,76,22,CRITICAL,Very high fever detected
+130,96,100.1,121,56,10,CRITICAL,Heart rate is in a dangerous range
+51,89,97.6,117,99,23,CRITICAL,Oxygen saturation is critically low
+45,99,98.4,95,108,11,CRITICAL,Heart rate is in a dangerous range
+113,92,101.7,135,61,28,HIGH,Oxygen saturation is below normal
+101,97,99.2,91,104,11,HIGH,Elevated heart rate
+108,90,101.1,146,83,14,HIGH,Oxygen saturation is below normal
+52,91,99.6,149,97,21,HIGH,Oxygen saturation is below normal
+131,89,96.0,102,91,27,CRITICAL,Oxygen saturation is critically low
+107,94,97.4,96,79,20,HIGH,Elevated heart rate
+82,92,102.1,176,85,17,HIGH,Oxygen saturation is below normal
+135,92,103.3,176,82,21,CRITICAL,Heart rate is in a dangerous range
+135,100,99.4,88,105,28,CRITICAL,Heart rate is in a dangerous range
+55,94,100.6,168,84,18,HIGH,High blood pressure detected
+79,89,101.3,90,90,21,CRITICAL,Oxygen saturation is critically low
+80,91,96.0,114,66,15,HIGH,Oxygen saturation is below normal
+64,87,97.6,169,96,15,CRITICAL,Oxygen saturation is critically low
+92,93,97.0,135,66,30,HIGH,Oxygen saturation is below normal
+87,96,99.2,131,96,27,HIGH,High blood pressure detected
+130,91,102.8,113,69,29,CRITICAL,Heart rate is in a dangerous range
+138,93,101.9,143,107,28,CRITICAL,Heart rate is in a dangerous range
+111,98,99.6,95,87,18,HIGH,Elevated heart rate
+114,88,102.1,109,100,11,CRITICAL,Oxygen saturation is critically low
+105,88,101.6,149,87,11,CRITICAL,Oxygen saturation is critically low
+113,93,97.3,162,81,12,HIGH,Oxygen saturation is below normal
+131,98,102.6,136,93,25,CRITICAL,Heart rate is in a dangerous range
+84,97,99.1,140,64,26,HIGH,Breathing rate is too high
+66,94,103.2,90,76,16,CRITICAL,Very high fever detected
+80,96,99.0,130,88,30,HIGH,Breathing rate is too high
+73,93,100.4,111,109,20,HIGH,Oxygen saturation is below normal
+81,97,99.2,139,103,28,HIGH,High blood pressure detected
+63,89,97.2,115,69,16,CRITICAL,Oxygen saturation is critically low
+133,87,97.4,96,100,16,CRITICAL,Oxygen saturation is critically low
+89,88,102.5,156,96,25,CRITICAL,Oxygen saturation is critically low
+137,98,103.0,145,62,23,CRITICAL,Heart rate is in a dangerous range
+137,89,97.3,102,99,17,CRITICAL,Oxygen saturation is critically low
+64,90,100.5,115,81,16,HIGH,Oxygen saturation is below normal
+50,99,102.4,102,73,18,MEDIUM,Fever detected
+130,86,97.1,128,76,20,CRITICAL,Oxygen saturation is critically low
+66,92,96.9,164,78,10,HIGH,Oxygen saturation is below normal
+71,96,103.3,129,107,19,CRITICAL,Very high fever detected
+137,89,98.5,111,100,16,CRITICAL,Oxygen saturation is critically low
+57,90,99.2,100,90,26,HIGH,Oxygen saturation is below normal
+94,95,102.1,148,64,16,HIGH,High blood pressure detected
+81,93,99.6,126,61,20,HIGH,Oxygen saturation is below normal
+94,94,99.3,137,81,19,LOW,Vitals are within normal range
+78,99,97.0,166,71,11,HIGH,High blood pressure detected
+139,86,103.8,100,87,19,CRITICAL,Oxygen saturation is critically low
+88,100,103.6,107,98,14,CRITICAL,Very high fever detected
+108,85,96.2,174,63,17,CRITICAL,Oxygen saturation is critically low
+59,100,102.8,95,78,13,MEDIUM,Fever detected
+78,92,103.2,130,87,24,CRITICAL,Very high fever detected
+131,89,102.2,99,71,12,CRITICAL,Oxygen saturation is critically low
+45,89,102.9,174,104,27,CRITICAL,Oxygen saturation is critically low
+55,92,103.1,176,83,24,CRITICAL,Very high fever detected
+76,87,97.6,170,93,10,CRITICAL,Oxygen saturation is critically low
+80,86,99.4,149,79,14,CRITICAL,Oxygen saturation is critically low
+64,89,99.4,105,103,25,CRITICAL,Oxygen saturation is critically low
+92,89,98.7,133,96,22,CRITICAL,Oxygen saturation is critically low
+110,100,101.0,128,76,16,HIGH,Elevated heart rate
+80,92,102.3,148,97,13,HIGH,Oxygen saturation is below normal
+140,96,97.7,96,67,27,CRITICAL,Heart rate is in a dangerous range
+67,96,100.4,102,86,26,HIGH,Breathing rate is too high
+73,86,101.5,125,86,18,CRITICAL,Oxygen saturation is critically low
+97,97,100.7,99,101,22,HIGH,High blood pressure detected
+138,87,100.0,91,79,16,CRITICAL,Oxygen saturation is critically low
+64,88,101.1,105,84,30,CRITICAL,Oxygen saturation is critically low
+78,94,103.5,93,66,17,CRITICAL,Very high fever detected
+107,93,98.9,165,69,28,HIGH,Oxygen saturation is below normal
+137,89,97.8,123,107,20,CRITICAL,Oxygen saturation is critically low
+136,90,99.1,124,94,26,CRITICAL,Heart rate is in a dangerous range
+115,86,103.5,128,86,11,CRITICAL,Oxygen saturation is critically low
+74,100,97.2,103,69,17,LOW,Vitals are within normal range
+93,98,96.1,115,74,12,LOW,Vitals are within normal range
+135,100,103.0,162,105,19,CRITICAL,Heart rate is in a dangerous range
+129,94,98.0,176,68,27,CRITICAL,Heart rate is in a dangerous range
+127,85,99.3,105,94,30,CRITICAL,Oxygen saturation is critically low
+112,89,96.8,95,55,18,CRITICAL,Oxygen saturation is critically low
+59,86,102.3,154,94,28,CRITICAL,Oxygen saturation is critically low
+75,85,99.0,121,100,27,CRITICAL,Oxygen saturation is critically low
+57,93,103.2,119,60,29,CRITICAL,Very high fever detected
+101,93,99.8,99,60,26,HIGH,Oxygen saturation is below normal
+79,89,101.3,137,57,28,CRITICAL,Oxygen saturation is critically low
+62,92,99.2,141,64,17,HIGH,Oxygen saturation is below normal
+48,86,102.4,170,61,19,CRITICAL,Oxygen saturation is critically low
+93,85,97.3,85,64,13,CRITICAL,Oxygen saturation is critically low
+81,89,103.3,125,95,11,CRITICAL,Oxygen saturation is critically low
+73,96,96.5,148,55,17,HIGH,High blood pressure detected
+60,88,103.0,145,72,11,CRITICAL,Oxygen saturation is critically low
+47,100,96.6,163,61,14,CRITICAL,Heart rate is in a dangerous range
+137,97,97.2,105,60,29,CRITICAL,Heart rate is in a dangerous range
+73,96,97.0,117,103,13,HIGH,High blood pressure detected
+126,92,100.7,121,106,29,CRITICAL,Heart rate is in a dangerous range
+140,86,97.9,172,82,15,CRITICAL,Oxygen saturation is critically low
+96,96,99.5,140,105,13,HIGH,High blood pressure detected
+54,95,98.2,149,55,25,HIGH,High blood pressure detected
+120,90,101.3,112,59,19,HIGH,Oxygen saturation is below normal
+60,96,101.8,178,59,14,HIGH,High blood pressure detected
+62,97,103.2,115,78,23,CRITICAL,Very high fever detected
+117,87,96.9,124,106,18,CRITICAL,Oxygen saturation is critically low
+58,92,99.3,110,65,10,HIGH,Oxygen saturation is below normal
+76,88,101.3,154,76,23,CRITICAL,Oxygen saturation is critically low
+127,100,103.7,88,91,30,CRITICAL,Heart rate is in a dangerous range
+88,88,96.6,118,84,17,CRITICAL,Oxygen saturation is critically low
+82,95,103.5,85,101,12,CRITICAL,Very high fever detected
+59,97,100.9,89,89,25,HIGH,Breathing rate is too high
+137,93,96.7,157,73,27,CRITICAL,Heart rate is in a dangerous range
+115,97,102.0,153,92,30,HIGH,Elevated heart rate
+85,91,103.6,158,96,19,CRITICAL,Very high fever detected
+77,96,99.4,104,81,22,LOW,Vitals are within normal range
+72,94,102.2,101,104,29,HIGH,High blood pressure detected
+56,97,102.2,124,102,19,HIGH,High blood pressure detected
+106,97,98.3,127,57,27,HIGH,Elevated heart rate
+96,93,97.1,86,80,11,HIGH,Oxygen saturation is below normal
+110,91,96.4,150,97,28,HIGH,Oxygen saturation is below normal
+100,97,102.5,141,88,11,HIGH,High blood pressure detected
+72,96,99.3,156,74,12,HIGH,High blood pressure detected
+65,98,96.6,156,76,18,HIGH,High blood pressure detected
+69,95,102.0,90,106,22,HIGH,High blood pressure detected
+98,98,97.0,160,62,22,HIGH,High blood pressure detected
+67,96,101.4,156,80,16,HIGH,High blood pressure detected
+90,87,98.2,95,65,26,CRITICAL,Oxygen saturation is critically low
+92,92,99.9,102,87,26,HIGH,Oxygen saturation is below normal
+104,90,100.3,146,66,15,HIGH,Oxygen saturation is below normal
+98,89,103.3,90,58,27,CRITICAL,Oxygen saturation is critically low
+65,91,102.9,132,55,21,HIGH,Oxygen saturation is below normal
+100,97,100.8,118,69,27,HIGH,Breathing rate is too high
+138,85,96.0,165,75,30,CRITICAL,Oxygen saturation is critically low
+82,98,101.1,106,62,16,MEDIUM,Fever detected
+102,87,103.4,142,110,13,CRITICAL,Oxygen saturation is critically low
+122,97,96.0,171,82,26,CRITICAL,Heart rate is in a dangerous range
+139,90,97.4,122,105,15,CRITICAL,Heart rate is in a dangerous range
+127,85,103.7,131,79,17,CRITICAL,Oxygen saturation is critically low
+86,87,100.0,109,77,14,CRITICAL,Oxygen saturation is critically low
+80,96,102.0,134,108,12,HIGH,High blood pressure detected
+70,90,102.8,124,83,11,HIGH,Oxygen saturation is below normal
+107,99,102.4,108,109,15,HIGH,Elevated heart rate
+53,99,97.7,167,70,21,HIGH,High blood pressure detected
+119,89,97.6,94,98,12,CRITICAL,Oxygen saturation is critically low
+55,86,102.7,105,76,28,CRITICAL,Oxygen saturation is critically low
+71,94,97.0,114,100,16,HIGH,High blood pressure detected
+107,98,100.6,96,65,20,HIGH,Elevated heart rate
+77,98,97.8,122,98,10,HIGH,High blood pressure detected
+62,86,97.1,171,74,29,CRITICAL,Oxygen saturation is critically low
+47,85,96.2,103,62,25,CRITICAL,Oxygen saturation is critically low
+83,96,98.3,100,91,12,HIGH,High blood pressure detected
+79,93,97.0,88,58,10,HIGH,Oxygen saturation is below normal
+121,90,99.9,97,57,28,CRITICAL,Heart rate is in a dangerous range
+106,89,101.3,91,100,28,CRITICAL,Oxygen saturation is critically low
+137,86,96.2,115,74,22,CRITICAL,Oxygen saturation is critically low
+121,93,98.3,102,83,19,CRITICAL,Heart rate is in a dangerous range
+50,97,98.8,147,85,23,HIGH,High blood pressure detected
+131,100,99.3,134,64,14,CRITICAL,Heart rate is in a dangerous range
+52,85,102.5,121,64,28,CRITICAL,Oxygen saturation is critically low
+134,96,96.7,172,70,11,CRITICAL,Heart rate is in a dangerous range
+98,94,103.4,167,60,26,CRITICAL,Very high fever detected
+48,86,102.8,93,79,25,CRITICAL,Oxygen saturation is critically low
+59,95,101.9,110,101,26,HIGH,High blood pressure detected
+66,97,101.1,109,87,27,HIGH,Breathing rate is too high
+83,97,100.4,115,93,29,HIGH,High blood pressure detected
+121,89,102.8,175,58,25,CRITICAL,Oxygen saturation is critically low
+132,87,98.3,146,90,20,CRITICAL,Oxygen saturation is critically low
+94,97,96.6,93,106,30,HIGH,High blood pressure detected
+109,99,100.4,107,96,22,HIGH,Elevated heart rate
+58,92,103.1,171,81,19,CRITICAL,Very high fever detected
+58,85,101.3,165,76,13,CRITICAL,Oxygen saturation is critically low
+61,94,96.4,167,91,13,HIGH,High blood pressure detected
+121,85,102.2,166,91,21,CRITICAL,Oxygen saturation is critically low
+58,94,98.0,146,91,15,HIGH,High blood pressure detected
+58,87,100.7,89,104,27,CRITICAL,Oxygen saturation is critically low
+83,85,103.1,91,82,23,CRITICAL,Oxygen saturation is critically low
+93,95,99.4,97,60,21,LOW,Vitals are within normal range
+104,88,96.9,169,97,25,CRITICAL,Oxygen saturation is critically low
+52,85,102.6,173,72,20,CRITICAL,Oxygen saturation is critically low
+108,86,100.7,117,97,18,CRITICAL,Oxygen saturation is critically low
+82,91,100.4,107,89,15,HIGH,Oxygen saturation is below normal
+73,87,103.7,124,110,13,CRITICAL,Oxygen saturation is critically low
+132,96,98.6,173,86,10,CRITICAL,Heart rate is in a dangerous range
+81,91,97.8,95,99,14,HIGH,Oxygen saturation is below normal
+61,93,99.7,170,86,25,HIGH,Oxygen saturation is below normal
+72,91,104.0,179,75,25,CRITICAL,Very high fever detected
+71,89,100.8,108,77,30,CRITICAL,Oxygen saturation is critically low
+55,86,103.3,160,82,14,CRITICAL,Oxygen saturation is critically low
+85,85,98.5,146,58,28,CRITICAL,Oxygen saturation is critically low
+53,98,102.1,108,101,24,HIGH,High blood pressure detected
+92,92,99.8,180,109,21,HIGH,Oxygen saturation is below normal
+56,87,103.1,141,95,20,CRITICAL,Oxygen saturation is critically low
+57,94,100.7,108,62,19,MEDIUM,Fever detected
+85,94,96.3,119,98,12,HIGH,High blood pressure detected
+100,92,96.3,180,94,20,HIGH,Oxygen saturation is below normal
+89,97,96.7,137,87,15,LOW,Vitals are within normal range
+80,100,103.8,148,92,25,CRITICAL,Very high fever detected
+138,98,103.6,145,106,14,CRITICAL,Heart rate is in a dangerous range
+115,88,98.1,146,84,15,CRITICAL,Oxygen saturation is critically low
+100,86,98.1,90,64,18,CRITICAL,Oxygen saturation is critically low
+104,91,101.4,95,92,25,HIGH,Oxygen saturation is below normal
+53,90,98.3,178,100,23,HIGH,Oxygen saturation is below normal
+129,90,98.4,143,100,25,CRITICAL,Heart rate is in a dangerous range
+139,87,103.0,168,72,19,CRITICAL,Oxygen saturation is critically low
+107,86,101.3,118,70,15,CRITICAL,Oxygen saturation is critically low
+65,96,97.8,138,104,14,HIGH,High blood pressure detected
+126,96,97.3,166,64,26,CRITICAL,Heart rate is in a dangerous range
+116,89,99.1,178,78,10,CRITICAL,Oxygen saturation is critically low
+125,86,103.3,116,73,11,CRITICAL,Oxygen saturation is critically low
+92,99,100.3,176,83,21,HIGH,High blood pressure detected
+111,87,99.6,91,100,28,CRITICAL,Oxygen saturation is critically low
+96,92,102.4,143,86,12,HIGH,Oxygen saturation is below normal
+47,92,99.9,106,59,29,CRITICAL,Heart rate is in a dangerous range
+55,99,98.5,177,103,15,HIGH,High blood pressure detected
+45,91,103.6,154,103,21,CRITICAL,Heart rate is in a dangerous range
+88,87,97.5,160,99,18,CRITICAL,Oxygen saturation is critically low
+112,93,102.0,146,100,29,HIGH,Oxygen saturation is below normal
+89,87,96.8,154,77,26,CRITICAL,Oxygen saturation is critically low
+99,93,98.0,134,57,21,HIGH,Oxygen saturation is below normal
+69,93,99.8,168,100,12,HIGH,Oxygen saturation is below normal
+88,97,100.0,141,107,19,HIGH,High blood pressure detected
+130,90,102.2,86,100,11,CRITICAL,Heart rate is in a dangerous range
+89,99,100.7,120,61,27,HIGH,Breathing rate is too high
+100,86,101.4,179,83,24,CRITICAL,Oxygen saturation is critically low
+107,98,97.2,122,68,30,HIGH,Elevated heart rate
+57,94,99.8,100,108,28,HIGH,High blood pressure detected
+93,87,102.8,104,77,11,CRITICAL,Oxygen saturation is critically low
+97,96,103.4,130,68,27,CRITICAL,Very high fever detected
+124,89,103.8,129,89,14,CRITICAL,Oxygen saturation is critically low
+109,94,99.4,100,79,12,HIGH,Elevated heart rate
+102,95,102.5,145,77,13,HIGH,Elevated heart rate
+72,98,100.8,175,91,19,HIGH,High blood pressure detected
+137,97,99.3,162,99,25,CRITICAL,Heart rate is in a dangerous range
+108,98,97.1,154,56,22,HIGH,Elevated heart rate
+88,90,102.4,122,98,20,HIGH,Oxygen saturation is below normal
+135,94,99.6,85,61,25,CRITICAL,Heart rate is in a dangerous range
+81,92,98.1,176,102,19,HIGH,Oxygen saturation is below normal
+55,94,97.3,163,97,28,HIGH,High blood pressure detected
+47,100,103.1,88,101,24,CRITICAL,Heart rate is in a dangerous range
+97,90,100.2,99,62,13,HIGH,Oxygen saturation is below normal
+111,93,99.9,141,75,13,HIGH,Oxygen saturation is below normal
+72,87,96.8,143,84,23,CRITICAL,Oxygen saturation is critically low
+60,95,97.0,157,107,28,HIGH,High blood pressure detected
+87,87,100.6,127,78,29,CRITICAL,Oxygen saturation is critically low
+59,90,96.5,128,56,15,HIGH,Oxygen saturation is below normal
+49,96,100.8,164,57,28,CRITICAL,Heart rate is in a dangerous range
+130,92,98.0,111,88,15,CRITICAL,Heart rate is in a dangerous range
+50,99,99.2,173,104,16,HIGH,High blood pressure detected
+52,92,96.9,109,74,24,HIGH,Oxygen saturation is below normal
+97,89,103.2,136,102,25,CRITICAL,Oxygen saturation is critically low
+48,100,96.5,128,98,21,CRITICAL,Heart rate is in a dangerous range
+100,93,97.4,138,64,25,HIGH,Oxygen saturation is below normal
+78,94,103.9,145,96,22,CRITICAL,Very high fever detected
+127,97,101.2,85,66,27,CRITICAL,Heart rate is in a dangerous range
+97,99,102.9,170,99,28,HIGH,High blood pressure detected
+133,89,96.7,141,88,19,CRITICAL,Oxygen saturation is critically low
+67,93,97.6,135,69,22,HIGH,Oxygen saturation is below normal
+124,86,96.1,146,107,29,CRITICAL,Oxygen saturation is critically low
+77,98,97.5,146,57,15,HIGH,High blood pressure detected
+57,95,99.5,90,98,15,HIGH,High blood pressure detected
+55,89,96.8,136,81,27,CRITICAL,Oxygen saturation is critically low
+70,91,97.8,153,98,14,HIGH,Oxygen saturation is below normal
+93,91,99.3,124,58,23,HIGH,Oxygen saturation is below normal
+83,94,103.8,141,102,23,CRITICAL,Very high fever detected
+78,98,103.8,169,74,26,CRITICAL,Very high fever detected
+59,86,98.1,164,83,16,CRITICAL,Oxygen saturation is critically low
+118,93,102.7,134,80,26,HIGH,Oxygen saturation is below normal
+135,92,102.0,160,108,29,CRITICAL,Heart rate is in a dangerous range
+80,90,102.0,109,70,21,HIGH,Oxygen saturation is below normal
+78,97,99.7,178,78,19,HIGH,High blood pressure detected
+138,92,97.0,154,63,20,CRITICAL,Heart rate is in a dangerous range
+109,85,102.7,153,56,23,CRITICAL,Oxygen saturation is critically low
+103,95,96.5,157,65,25,HIGH,Elevated heart rate
+117,89,97.4,114,108,11,CRITICAL,Oxygen saturation is critically low
+76,93,96.0,88,79,15,HIGH,Oxygen saturation is below normal
+136,85,102.6,93,75,21,CRITICAL,Oxygen saturation is critically low
+102,93,101.8,98,88,12,HIGH,Oxygen saturation is below normal
+72,88,100.0,112,97,30,CRITICAL,Oxygen saturation is critically low
+95,85,101.2,162,77,21,CRITICAL,Oxygen saturation is critically low
+127,89,96.8,119,69,10,CRITICAL,Oxygen saturation is critically low
+115,92,103.9,90,90,24,CRITICAL,Very high fever detected
+72,91,102.7,95,76,24,HIGH,Oxygen saturation is below normal
+86,97,103.5,129,84,15,CRITICAL,Very high fever detected
+103,91,101.2,166,85,22,HIGH,Oxygen saturation is below normal
+128,94,97.2,105,104,15,CRITICAL,Heart rate is in a dangerous range
+117,94,101.3,163,96,26,HIGH,Elevated heart rate
+109,85,103.4,131,82,13,CRITICAL,Oxygen saturation is critically low
+105,92,99.9,129,87,16,HIGH,Oxygen saturation is below normal
+90,86,100.4,138,77,24,CRITICAL,Oxygen saturation is critically low
+124,86,103.1,118,72,12,CRITICAL,Oxygen saturation is critically low
+55,99,97.3,178,105,30,HIGH,High blood pressure detected
+92,96,101.1,131,56,11,MEDIUM,Fever detected
+121,95,98.5,103,76,23,CRITICAL,Heart rate is in a dangerous range
+135,87,102.3,110,103,17,CRITICAL,Oxygen saturation is critically low
+85,95,100.5,111,76,14,MEDIUM,Fever detected
+138,99,97.8,87,105,20,CRITICAL,Heart rate is in a dangerous range
+120,96,97.7,101,87,29,HIGH,Elevated heart rate
+104,88,101.6,126,55,19,CRITICAL,Oxygen saturation is critically low
+121,95,100.6,131,70,22,CRITICAL,Heart rate is in a dangerous range
+124,88,101.0,100,90,26,CRITICAL,Oxygen saturation is critically low
+47,88,98.9,171,82,30,CRITICAL,Oxygen saturation is critically low
+103,90,103.3,129,103,14,CRITICAL,Very high fever detected
+55,95,103.2,86,100,21,CRITICAL,Very high fever detected
+102,96,102.6,111,83,16,HIGH,Elevated heart rate
+122,91,96.3,107,58,18,CRITICAL,Heart rate is in a dangerous range
+63,100,99.3,145,79,13,HIGH,High blood pressure detected
+100,91,99.3,174,79,28,HIGH,Oxygen saturation is below normal
+117,95,102.1,149,106,24,HIGH,Elevated heart rate
+122,86,102.3,132,86,14,CRITICAL,Oxygen saturation is critically low
+120,88,100.8,153,85,24,CRITICAL,Oxygen saturation is critically low
+139,87,96.4,88,81,17,CRITICAL,Oxygen saturation is critically low
+118,89,100.5,157,73,20,CRITICAL,Oxygen saturation is critically low
+58,85,101.3,95,64,28,CRITICAL,Oxygen saturation is critically low
+99,95,97.9,163,99,27,HIGH,High blood pressure detected
+131,98,99.9,134,91,29,CRITICAL,Heart rate is in a dangerous range
+89,87,96.0,103,89,24,CRITICAL,Oxygen saturation is critically low
+98,90,101.2,145,66,25,HIGH,Oxygen saturation is below normal
+138,96,100.4,121,99,29,CRITICAL,Heart rate is in a dangerous range
+70,94,98.1,175,56,15,HIGH,High blood pressure detected
+74,98,99.2,168,70,22,HIGH,High blood pressure detected
+98,86,103.2,142,85,15,CRITICAL,Oxygen saturation is critically low
+98,98,98.1,144,57,25,HIGH,High blood pressure detected
+85,87,101.9,166,70,27,CRITICAL,Oxygen saturation is critically low
+82,90,103.1,146,66,19,CRITICAL,Very high fever detected
+78,98,101.9,114,110,21,HIGH,High blood pressure detected
+83,87,100.7,145,55,16,CRITICAL,Oxygen saturation is critically low
+136,86,96.5,170,107,14,CRITICAL,Oxygen saturation is critically low
+56,89,102.1,118,58,25,CRITICAL,Oxygen saturation is critically low
+78,86,102.4,103,63,12,CRITICAL,Oxygen saturation is critically low
+65,93,101.6,144,102,20,HIGH,Oxygen saturation is below normal
+81,94,100.0,106,89,17,LOW,Vitals are within normal range
+107,96,97.5,150,100,11,HIGH,Elevated heart rate
+114,91,100.9,135,66,15,HIGH,Oxygen saturation is below normal
+50,86,103.5,177,102,26,CRITICAL,Oxygen saturation is critically low
+89,87,97.7,90,77,14,CRITICAL,Oxygen saturation is critically low
+61,87,97.6,122,110,22,CRITICAL,Oxygen saturation is critically low
+107,98,103.9,133,107,11,CRITICAL,Very high fever detected
+71,89,103.8,117,97,22,CRITICAL,Oxygen saturation is critically low
+94,99,98.8,161,84,14,HIGH,High blood pressure detected
+126,95,102.7,113,86,11,CRITICAL,Heart rate is in a dangerous range
+120,87,98.8,127,88,16,CRITICAL,Oxygen saturation is critically low
+135,85,97.2,156,61,21,CRITICAL,Oxygen saturation is critically low
+128,100,99.1,155,95,20,CRITICAL,Heart rate is in a dangerous range
+109,99,101.5,179,77,17,HIGH,Elevated heart rate
+80,87,98.2,164,76,30,CRITICAL,Oxygen saturation is critically low
+83,91,101.6,105,56,10,HIGH,Oxygen saturation is below normal
+70,100,98.3,101,69,16,LOW,Vitals are within normal range
+86,89,100.1,87,74,22,CRITICAL,Oxygen saturation is critically low
+77,88,96.4,145,81,20,CRITICAL,Oxygen saturation is critically low
+122,97,102.2,107,103,26,CRITICAL,Heart rate is in a dangerous range
+91,98,100.0,155,70,21,HIGH,High blood pressure detected
+109,85,97.6,106,57,17,CRITICAL,Oxygen saturation is critically low
+86,89,101.7,161,72,23,CRITICAL,Oxygen saturation is critically low
+52,91,98.2,134,78,23,HIGH,Oxygen saturation is below normal
+70,90,98.4,157,73,15,HIGH,Oxygen saturation is below normal
+85,100,97.4,164,80,28,HIGH,High blood pressure detected
+103,88,96.1,173,108,22,CRITICAL,Oxygen saturation is critically low
+115,98,96.9,147,89,21,HIGH,Elevated heart rate
+61,90,98.9,159,72,20,HIGH,Oxygen saturation is below normal
+77,92,100.2,121,76,18,HIGH,Oxygen saturation is below normal
+87,93,103.2,126,76,21,CRITICAL,Very high fever detected
+60,88,103.8,144,95,18,CRITICAL,Oxygen saturation is critically low
+51,87,96.1,144,108,20,CRITICAL,Oxygen saturation is critically low
+96,97,100.0,95,104,25,HIGH,High blood pressure detected
+139,97,100.1,112,103,14,CRITICAL,Heart rate is in a dangerous range
+114,91,98.5,108,98,23,HIGH,Oxygen saturation is below normal
+107,88,100.8,133,58,26,CRITICAL,Oxygen saturation is critically low
+66,89,98.5,180,90,10,CRITICAL,Oxygen saturation is critically low
+135,100,100.9,112,56,17,CRITICAL,Heart rate is in a dangerous range
+91,88,103.7,145,103,19,CRITICAL,Oxygen saturation is critically low
+106,90,98.7,144,103,15,HIGH,Oxygen saturation is below normal
+112,97,99.3,161,109,16,HIGH,Elevated heart rate
+114,86,103.3,137,94,27,CRITICAL,Oxygen saturation is critically low
+96,94,97.6,121,65,20,LOW,Vitals are within normal range
+105,93,100.3,153,76,10,HIGH,Oxygen saturation is below normal
+81,95,101.0,121,106,25,HIGH,High blood pressure detected
+138,96,100.7,96,59,21,CRITICAL,Heart rate is in a dangerous range
+115,97,100.4,92,97,13,HIGH,Elevated heart rate
+74,85,100.1,119,97,24,CRITICAL,Oxygen saturation is critically low
+46,91,98.2,101,90,24,CRITICAL,Heart rate is in a dangerous range
+78,86,102.3,96,56,19,CRITICAL,Oxygen saturation is critically low
+55,96,96.8,87,62,21,LOW,Vitals are within normal range
+88,99,96.9,148,106,11,HIGH,High blood pressure detected
+83,86,97.1,123,99,16,CRITICAL,Oxygen saturation is critically low
+48,91,100.0,135,92,26,CRITICAL,Heart rate is in a dangerous range
+121,96,96.5,111,71,22,CRITICAL,Heart rate is in a dangerous range
+100,88,103.7,110,109,15,CRITICAL,Oxygen saturation is critically low
+84,100,101.7,100,78,12,MEDIUM,Fever detected
+71,96,102.6,160,95,15,HIGH,High blood pressure detected
+119,93,99.5,137,99,25,HIGH,Oxygen saturation is below normal
+46,97,97.8,142,76,11,CRITICAL,Heart rate is in a dangerous range
+45,87,103.4,156,56,20,CRITICAL,Oxygen saturation is critically low
+67,85,96.3,163,75,23,CRITICAL,Oxygen saturation is critically low
+137,89,101.8,133,70,25,CRITICAL,Oxygen saturation is critically low
+102,86,100.6,166,78,26,CRITICAL,Oxygen saturation is critically low
+137,96,96.4,144,84,28,CRITICAL,Heart rate is in a dangerous range
+55,93,103.5,173,78,14,CRITICAL,Very high fever detected
+79,93,102.1,166,57,12,HIGH,Oxygen saturation is below normal
+75,96,100.0,87,66,27,HIGH,Breathing rate is too high
+107,89,102.4,153,83,25,CRITICAL,Oxygen saturation is critically low
+106,95,102.7,161,56,13,HIGH,Elevated heart rate
+75,95,102.8,86,79,25,HIGH,Breathing rate is too high
+93,86,96.4,121,91,16,CRITICAL,Oxygen saturation is critically low
+69,96,98.2,139,69,17,LOW,Vitals are within normal range
+55,90,99.8,134,98,20,HIGH,Oxygen saturation is below normal
+60,93,101.7,116,101,30,HIGH,Oxygen saturation is below normal
+106,87,101.5,91,99,26,CRITICAL,Oxygen saturation is critically low
+76,97,97.7,157,72,21,HIGH,High blood pressure detected
+83,97,103.3,114,81,30,CRITICAL,Very high fever detected
+53,89,97.1,98,98,18,CRITICAL,Oxygen saturation is critically low
+79,85,100.7,117,104,19,CRITICAL,Oxygen saturation is critically low
+69,88,100.7,165,70,12,CRITICAL,Oxygen saturation is critically low
+53,90,98.3,100,72,10,HIGH,Oxygen saturation is below normal
+64,97,102.1,115,81,25,HIGH,Breathing rate is too high
+68,85,101.0,162,103,27,CRITICAL,Oxygen saturation is critically low
+126,88,100.3,166,78,27,CRITICAL,Oxygen saturation is critically low
+46,100,97.0,148,91,29,CRITICAL,Heart rate is in a dangerous range
+105,90,100.6,111,107,11,HIGH,Oxygen saturation is below normal
+131,94,100.0,145,86,28,CRITICAL,Heart rate is in a dangerous range
+108,92,97.4,174,68,26,HIGH,Oxygen saturation is below normal
+72,91,96.9,165,85,12,HIGH,Oxygen saturation is below normal
+104,90,100.9,131,79,23,HIGH,Oxygen saturation is below normal
+90,93,102.8,110,84,26,HIGH,Oxygen saturation is below normal
+107,91,102.7,156,94,15,HIGH,Oxygen saturation is below normal
+47,89,97.0,173,90,24,CRITICAL,Oxygen saturation is critically low
+85,97,102.1,146,79,16,HIGH,High blood pressure detected
+139,96,102.5,113,97,28,CRITICAL,Heart rate is in a dangerous range
+79,87,101.9,180,65,11,CRITICAL,Oxygen saturation is critically low
+87,99,102.8,147,55,13,HIGH,High blood pressure detected
+80,94,99.5,112,95,25,HIGH,High blood pressure detected
+81,96,102.1,163,66,29,HIGH,High blood pressure detected
+136,93,97.8,91,101,10,CRITICAL,Heart rate is in a dangerous range
+77,97,103.2,134,59,30,CRITICAL,Very high fever detected
+116,100,98.0,115,79,30,HIGH,Elevated heart rate
+105,93,96.6,92,107,27,HIGH,Oxygen saturation is below normal
+129,86,97.0,147,85,19,CRITICAL,Oxygen saturation is critically low
+65,91,100.6,157,57,18,HIGH,Oxygen saturation is below normal
+102,99,99.2,163,102,16,HIGH,Elevated heart rate
+63,92,99.4,178,85,12,HIGH,Oxygen saturation is below normal
+117,96,102.3,157,103,27,HIGH,Elevated heart rate
+66,99,97.1,91,102,24,HIGH,High blood pressure detected
+87,92,97.7,179,61,22,HIGH,Oxygen saturation is below normal
+132,99,99.5,90,96,30,CRITICAL,Heart rate is in a dangerous range
+98,97,100.8,164,57,18,HIGH,High blood pressure detected
+67,94,100.5,90,82,14,MEDIUM,Fever detected
+117,90,103.1,123,107,27,CRITICAL,Very high fever detected
+79,87,97.2,160,109,22,CRITICAL,Oxygen saturation is critically low
+52,93,101.8,163,58,30,HIGH,Oxygen saturation is below normal
+125,93,101.4,149,97,23,CRITICAL,Heart rate is in a dangerous range
+70,97,102.0,127,99,24,HIGH,High blood pressure detected
+89,95,100.9,178,70,11,HIGH,High blood pressure detected
+47,92,99.8,144,87,17,CRITICAL,Heart rate is in a dangerous range
+118,99,101.7,163,99,14,HIGH,Elevated heart rate
+137,99,96.1,151,77,21,CRITICAL,Heart rate is in a dangerous range
+56,94,104.0,131,72,28,CRITICAL,Very high fever detected
+118,99,97.9,137,63,27,HIGH,Elevated heart rate
+114,88,96.8,179,110,14,CRITICAL,Oxygen saturation is critically low
+55,93,96.6,127,63,28,HIGH,Oxygen saturation is below normal
+52,92,103.0,175,79,17,HIGH,Oxygen saturation is below normal
+84,88,101.2,132,60,30,CRITICAL,Oxygen saturation is critically low
+67,100,103.7,151,84,15,CRITICAL,Very high fever detected
+57,87,96.6,96,68,30,CRITICAL,Oxygen saturation is critically low
+57,96,99.4,148,107,15,HIGH,High blood pressure detected
+107,98,99.9,93,74,10,HIGH,Elevated heart rate
+52,99,97.4,93,110,10,HIGH,High blood pressure detected
+115,98,102.9,146,70,16,HIGH,Elevated heart rate
+135,99,101.0,151,80,17,CRITICAL,Heart rate is in a dangerous range
+50,95,98.3,140,104,12,HIGH,High blood pressure detected
+86,94,96.4,135,58,28,HIGH,Breathing rate is too high
+108,100,98.3,110,84,29,HIGH,Elevated heart rate
+74,96,100.8,163,81,15,HIGH,High blood pressure detected
+137,93,101.2,104,102,13,CRITICAL,Heart rate is in a dangerous range
+127,86,103.2,108,81,18,CRITICAL,Oxygen saturation is critically low
+100,91,102.1,107,57,21,HIGH,Oxygen saturation is below normal
+60,89,99.6,161,97,16,CRITICAL,Oxygen saturation is critically low
+129,91,96.7,168,85,22,CRITICAL,Heart rate is in a dangerous range
+46,85,100.1,95,74,25,CRITICAL,Oxygen saturation is critically low
+73,95,100.6,144,82,25,HIGH,High blood pressure detected
+63,94,96.5,130,97,12,HIGH,High blood pressure detected
+71,100,96.1,179,60,18,HIGH,High blood pressure detected
+107,85,97.6,171,108,22,CRITICAL,Oxygen saturation is critically low
+101,97,104.0,113,78,13,CRITICAL,Very high fever detected
+59,86,100.5,172,109,12,CRITICAL,Oxygen saturation is critically low
+48,93,99.6,115,61,25,CRITICAL,Heart rate is in a dangerous range
+73,92,100.3,180,73,20,HIGH,Oxygen saturation is below normal
+72,93,96.6,146,59,14,HIGH,Oxygen saturation is below normal
+87,100,103.8,107,77,24,CRITICAL,Very high fever detected
+61,94,96.1,125,86,29,HIGH,Breathing rate is too high
+46,91,102.0,175,82,22,CRITICAL,Heart rate is in a dangerous range
+94,96,97.4,172,76,16,HIGH,High blood pressure detected
+119,90,103.3,151,71,20,CRITICAL,Very high fever detected
+121,92,99.2,163,104,21,CRITICAL,Heart rate is in a dangerous range
+67,96,103.7,94,69,20,CRITICAL,Very high fever detected
+68,100,101.8,153,60,18,HIGH,High blood pressure detected
+83,85,103.4,99,72,28,CRITICAL,Oxygen saturation is critically low
+72,87,98.4,163,66,18,CRITICAL,Oxygen saturation is critically low
+50,89,100.1,154,68,25,CRITICAL,Oxygen saturation is critically low
+55,99,102.1,165,61,29,HIGH,High blood pressure detected
+89,89,101.7,110,82,11,CRITICAL,Oxygen saturation is critically low
+72,90,96.8,85,92,23,HIGH,Oxygen saturation is below normal
+100,85,100.3,170,74,20,CRITICAL,Oxygen saturation is critically low
+76,85,99.9,107,59,27,CRITICAL,Oxygen saturation is critically low
+56,90,98.8,162,74,13,HIGH,Oxygen saturation is below normal
+74,100,100.5,168,107,28,HIGH,High blood pressure detected
+97,97,97.5,115,66,19,LOW,Vitals are within normal range
+123,99,100.5,148,93,24,CRITICAL,Heart rate is in a dangerous range
+51,94,97.4,153,71,22,HIGH,High blood pressure detected
+68,93,99.2,88,55,22,HIGH,Oxygen saturation is below normal
+115,100,100.9,129,99,23,HIGH,Elevated heart rate
+64,91,96.4,89,99,20,HIGH,Oxygen saturation is below normal
+74,85,100.6,150,66,20,CRITICAL,Oxygen saturation is critically low
+60,93,102.5,111,87,21,HIGH,Oxygen saturation is below normal
+140,93,101.4,87,99,17,CRITICAL,Heart rate is in a dangerous range
+89,86,98.9,101,59,16,CRITICAL,Oxygen saturation is critically low
+111,99,103.5,161,55,14,CRITICAL,Very high fever detected
+51,93,102.2,180,83,18,HIGH,Oxygen saturation is below normal
+56,87,96.7,128,99,24,CRITICAL,Oxygen saturation is critically low
+47,97,98.2,97,82,12,CRITICAL,Heart rate is in a dangerous range
+81,89,101.7,140,73,13,CRITICAL,Oxygen saturation is critically low
+105,86,100.2,166,95,18,CRITICAL,Oxygen saturation is critically low
+74,93,103.9,127,101,15,CRITICAL,Very high fever detected
+71,92,103.9,105,59,30,CRITICAL,Very high fever detected
+62,90,96.6,109,73,21,HIGH,Oxygen saturation is below normal
+128,90,103.2,114,57,10,CRITICAL,Heart rate is in a dangerous range
+106,90,96.7,159,106,16,HIGH,Oxygen saturation is below normal
+64,92,99.9,116,87,18,HIGH,Oxygen saturation is below normal
+111,86,102.9,170,93,13,CRITICAL,Oxygen saturation is critically low
+118,99,97.3,144,105,30,HIGH,Elevated heart rate
+134,100,100.9,128,66,14,CRITICAL,Heart rate is in a dangerous range
+122,89,98.1,151,61,22,CRITICAL,Oxygen saturation is critically low
+93,89,103.4,152,67,18,CRITICAL,Oxygen saturation is critically low
+132,88,99.3,137,63,29,CRITICAL,Oxygen saturation is critically low
+51,91,97.2,162,72,23,HIGH,Oxygen saturation is below normal
+85,96,99.7,98,83,10,LOW,Vitals are within normal range
+111,87,96.4,104,88,29,CRITICAL,Oxygen saturation is critically low
+82,97,98.3,156,76,19,HIGH,High blood pressure detected
+124,97,99.2,154,102,10,CRITICAL,Heart rate is in a dangerous range
+47,87,97.1,94,71,26,CRITICAL,Oxygen saturation is critically low
+69,98,96.9,98,65,21,LOW,Vitals are within normal range
+98,96,98.0,150,106,15,HIGH,High blood pressure detected
+77,99,100.3,177,75,14,HIGH,High blood pressure detected
+126,90,98.4,111,92,24,CRITICAL,Heart rate is in a dangerous range
+116,99,102.1,159,94,23,HIGH,Elevated heart rate
+58,87,100.5,127,85,17,CRITICAL,Oxygen saturation is critically low
+90,97,97.9,89,103,19,HIGH,High blood pressure detected
+53,85,99.6,91,75,24,CRITICAL,Oxygen saturation is critically low
+67,94,96.0,87,108,24,HIGH,High blood pressure detected

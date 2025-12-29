@@ -1,0 +1,82 @@
+[
+  {
+    "oxygen_saturation": 97.5,
+    "heart_rate": 95,
+    "respiratory_rate": 21,
+    "temperature": 98.3,
+    "systolic_bp": 140,
+    "diastolic_bp": 80
+  },
+  {
+    "oxygen_saturation": 93.7,
+    "heart_rate": 78,
+    "respiratory_rate": 23,
+    "temperature": 98.0,
+    "systolic_bp": 160,
+    "diastolic_bp": 90
+  },
+  {
+    "oxygen_saturation": 96.5,
+    "heart_rate": 118,
+    "respiratory_rate": 18,
+    "temperature": 97.7,
+    "systolic_bp": 130,
+    "diastolic_bp": 80
+  },
+  {
+    "oxygen_saturation": 93.6,
+    "heart_rate": 57,
+    "respiratory_rate": 18,
+    "temperature": 98.8,
+    "systolic_bp": 120,
+    "diastolic_bp": 80
+  },
+  {
+    "oxygen_saturation": 98.5,
+    "heart_rate": 118,
+    "respiratory_rate": 13,
+    "temperature": 98.2,
+    "systolic_bp": 120,
+    "diastolic_bp": 80
+  },
+  {
+    "oxygen_saturation": 96.3,
+    "heart_rate": 113,
+    "respiratory_rate": 14,
+    "temperature": 98.4,
+    "systolic_bp": 120,
+    "diastolic_bp": 80
+  },
+  {
+    "oxygen_saturation": 95.0,
+    "heart_rate": 76,
+    "respiratory_rate": 20,
+    "temperature": 98.2,
+    "systolic_bp": 120,
+    "diastolic_bp": 80
+  },
+  {
+    "oxygen_saturation": 97.1,
+    "heart_rate": 119,
+    "respiratory_rate": 12,
+    "temperature": 98.1,
+    "systolic_bp": 130,
+    "diastolic_bp": 90
+  },
+  {
+    "oxygen_saturation": 96.7,
+    "heart_rate": 61,
+    "respiratory_rate": 24,
+    "temperature": 97.6,
+    "systolic_bp": 160,
+    "diastolic_bp": 80
+  },
+  {
+    "oxygen_saturation": 98.4,
+    "heart_rate": 75,
+    "respiratory_rate": 14,
+    "temperature": 98.7,
+    "systolic_bp": 150,
+    "diastolic_bp": 80
+  }
+]

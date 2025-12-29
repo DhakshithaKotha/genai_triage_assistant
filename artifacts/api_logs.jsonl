@@ -1,0 +1,2 @@
+{"timestamp": "2025-12-26T17:54:16.071349", "endpoint": "/predict", "input": {"oxygen_saturation": 100.0, "heart_rate": 20.0, "respiratory_rate": 5.0, "temperature": 90.0, "systolic_bp": 50.0, "diastolic_bp": 30.0}, "prediction": "CRITICAL"}
+{"timestamp": "2025-12-26T17:55:06.078812", "endpoint": "/predict", "input": {"oxygen_saturation": 100.0, "heart_rate": 20.0, "respiratory_rate": 5.0, "temperature": 90.0, "systolic_bp": 50.0, "diastolic_bp": 30.0}, "prediction": "CRITICAL"}
